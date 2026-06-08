@@ -1,0 +1,16 @@
+vendor/
+node_modules/
+.env
+.env.*
+!.env.example
+/backend/storage/*.key
+/backend/public/storage
+/backend/public/build
+/frontend/dist/
+.DS_Store
+.idea/
+.vscode/
+.phpunit.result.cache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

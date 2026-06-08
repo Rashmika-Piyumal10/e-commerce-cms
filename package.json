@@ -1,0 +1,15 @@
+{
+  "name": "shopwave",
+  "private": true,
+  "version": "0.1.0",
+  "description": "ShopWave — multi-tenant e-commerce CMS",
+  "scripts": {
+    "dev:back": "cd backend && php artisan serve --host=0.0.0.0 --port=8000",
+    "dev:front": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm:dev:back\" \"npm:dev:front\"",
+    "queue": "cd backend && php artisan queue:work"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
